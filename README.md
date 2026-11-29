@@ -103,9 +103,9 @@ Selected initiatives focused on measurable workforce, data, financial-control, a
 ### Latest Insights
 
 <!-- BLOG-POST-LIST:START -->
+- [UKG Pro WFM Transmission: Audit-Readiness Architecture for Workforce Master-Data Quality: Compliance Assurance](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-11-27)
+- [UKG Pro WFM Transmission: Automation Design for Integration Reconciliation: Transformation Readiness](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-11-24)
 - [UKG Pro WFM Transmission: Governance Thresholds for Integration Latency: Enterprise Data Trust](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-11-21)
-- [UKG Pro WFM Transmission: Executive Scorecards for Manager Approval Backlog: Workforce Strategy](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-11-18)
-- [UKG Pro WFM Transmission: Early-Warning Controls for Leave And Attendance Alignment: Employee Experience](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-11-15)
 <!-- BLOG-POST-LIST:END -->
 
 ---
