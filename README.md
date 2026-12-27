@@ -103,9 +103,9 @@ Selected initiatives focused on measurable workforce, data, financial-control, a
 ### Latest Insights
 
 <!-- BLOG-POST-LIST:START -->
-- [UKG Pro WFM Transmission: Early-Warning Controls for Qualification Expiration Risk: Executive Decision Support](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-12-17)
-- [UKG Pro WFM Transmission: Audit-Readiness Architecture for Time-Clock Device Health: Service Capacity](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-12-14)
-- [UKG Pro WFM Transmission: Automation Design for Geofence Assurance: Financial Governance](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-12-11)
+- [UKG Pro WFM Transmission: Automation Design for Productive And Nonproductive Labor Mix: Workforce Strategy](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-12-26)
+- [UKG Pro WFM Transmission: Governance Thresholds for Labor Allocation Variance: Employee Experience](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-12-23)
+- [UKG Pro WFM Transmission: Control Reconciliation for Union-Rule Execution: Labor Cost Control](https://kronosguy.com/blog/ukg-pro-wfm-transmission-2026-12-20)
 <!-- BLOG-POST-LIST:END -->
 
 ---
